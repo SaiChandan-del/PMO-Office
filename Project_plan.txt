@@ -1,0 +1,6 @@
+Milestones :
+1. Requirement Gathering
+2. Design
+3. Development
+4. Testing
+5. Deployment
